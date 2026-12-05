@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Stalin Pereira: software architect, product engineer, AI engineer">
+<title>Stalin Pereira — I turn fuzzy problems into products that ship.</title>
+<defs>
+  <radialGradient id="glow" cx="0.15" cy="0.1" r="0.9">
+    <stop offset="0" stop-color="#F97316" stop-opacity="0.28"/>
+    <stop offset="0.45" stop-color="#F97316" stop-opacity="0.04"/>
+    <stop offset="1" stop-color="#0D0B0A" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="name" x1="0" x2="1">
+    <stop offset="0" stop-color="#FFF7ED"/>
+    <stop offset="1" stop-color="#FDBA74"/>
+  </linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.2" fill="#FFFFFF" fill-opacity="0.06"/>
+  </pattern>
+  <clipPath id="card"><rect width="1200" height="400" rx="22"/></clipPath>
+  <clipPath id="term"><rect x="650" y="108" width="500" height="232" rx="14"/></clipPath>
+</defs>
+<style>
+  .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:17px}
+  .orbit{transform-origin:540px 200px;animation:spin 40s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .pulse{animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  .rise{animation:rise 1s ease-out both}
+  .rise2{animation:rise 1s .25s ease-out both}
+  .rise3{animation:rise 1s .5s ease-out both}
+  @keyframes rise{from{opacity:0;transform:translateY(12px)}}
+  @keyframes l0{0%,3.75%{transform:translateX(0);animation-timing-function:steps(8)}5.81%,96%{transform:translateX(101px)}100%{transform:translateX(0)}}.l0{animation:l0 16.0s steps(1) infinite}@keyframes l1{0%,8.00%{opacity:0}9.56%,96%{opacity:1}100%{opacity:0}}.l1{opacity:0;animation:l1 16.0s linear infinite}@keyframes l2{0%,13.62%{transform:translateX(0);animation-timing-function:steps(15)}18.09%,96%{transform:translateX(177px)}100%{transform:translateX(0)}}.l2{animation:l2 16.0s steps(1) infinite}@keyframes l3{0%,20.28%{opacity:0}21.84%,96%{opacity:1}100%{opacity:0}}.l3{opacity:0;animation:l3 16.0s linear infinite}@keyframes l4{0%,25.91%{transform:translateX(0);animation-timing-function:steps(8)}27.97%,96%{transform:translateX(101px)}100%{transform:translateX(0)}}.l4{animation:l4 16.0s steps(1) infinite}@keyframes l5{0%,30.16%{opacity:0}31.72%,96%{opacity:1}100%{opacity:0}}.l5{opacity:0;animation:l5 16.0s linear infinite}@keyframes l6{0%,35.78%{transform:translateX(0);animation-timing-function:steps(32)}46.09%,96%{transform:translateX(360px)}100%{transform:translateX(0)}}.l6{animation:l6 16.0s steps(1) infinite}@keyframes l7{0%,48.28%{opacity:0}49.84%,96%{opacity:1}100%{opacity:0}}.l7{opacity:0;animation:l7 16.0s linear infinite}@keyframes cur{0%,53.91%{opacity:0}53.97%,96%{opacity:1}100%{opacity:0}}.cur{opacity:0;animation:cur 16.0s linear infinite}.blink{animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="400" fill="#0D0B0A"/>
+  <rect width="1200" height="400" fill="url(#dots)"/>
+  <rect width="1200" height="400" fill="url(#glow)"/>
+  <g class="orbit" fill="none" stroke="#F97316" stroke-opacity="0.16">
+    <circle cx="540" cy="200" r="250" stroke-dasharray="2 10"/>
+    <circle cx="540" cy="200" r="330" stroke-dasharray="1 14"/>
+    <circle cx="790" cy="200" r="5" fill="#F97316" fill-opacity="0.5" stroke="none"/>
+  </g>
+</g>
+
+<g class="sans">
+  <g class="rise">
+    <circle class="pulse" cx="66" cy="96" r="5" fill="#4ADE80"/>
+    <text x="80" y="101" font-size="14" font-weight="600" letter-spacing="2.4" fill="#A8A29E">BUILDING IN PUBLIC · STALIN-PEREIRA.COM</text>
+  </g>
+  <text class="rise2" x="58" y="178" font-size="66" font-weight="800" letter-spacing="-2" fill="url(#name)">Stalin Pereira</text>
+  <g class="rise3">
+    <text x="60" y="226" font-size="24" font-weight="500" fill="#E7E5E4">I turn fuzzy problems into</text>
+    <text x="60" y="258" font-size="24" font-weight="500" fill="#E7E5E4">products that <tspan fill="#F97316" font-weight="700">ship</tspan> — and <tspan fill="#F97316" font-weight="700">stay up</tspan>.</text>
+    <g font-size="14" font-weight="600" fill="#D6D3D1">
+      <rect x="60" y="292" width="146" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="133" y="313" text-anchor="middle">Software architect</text>
+      <rect x="216" y="292" width="146" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="289" y="313" text-anchor="middle">Product engineer</text>
+      <rect x="372" y="292" width="118" height="32" rx="16" fill="#F97316" fill-opacity="0.14" stroke="#F97316" stroke-opacity="0.5"/>
+      <text x="431" y="313" text-anchor="middle" fill="#FDBA74">AI engineer</text>
+    </g>
+  </g>
+</g>
+
+<g>
+  <rect x="650" y="70" width="500" height="270" rx="14" fill="#15110F" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <path d="M664 70h472a14 14 0 0 1 14 14v24h-500v-24a14 14 0 0 1 14-14z" fill="#1F1A17"/>
+  <circle cx="672" cy="89" r="6" fill="#FF5F57"/>
+  <circle cx="692" cy="89" r="6" fill="#FEBC2E"/>
+  <circle cx="712" cy="89" r="6" fill="#28C840"/>
+  <text x="900.0" y="94" text-anchor="middle" class="mono" font-size="13" fill="#78716C" style="font-size:13px">~/imatefx — zsh</text>
+  <g clip-path="url(#term)">
+  <text x="676" y="146" class="mono"><tspan fill="#F97316">❯</tspan> <tspan fill="#F5EFE9">whoami</tspan></text><rect class="l0" x="674" y="129" width="105" height="23" fill="#15110F"/>
+  <text x="676" y="169" class="mono l1" fill="#A8A29E">stalin · chief software architect</text>
+  <text x="676" y="192" class="mono"><tspan fill="#F97316">❯</tspan> <tspan fill="#F5EFE9">cat focus.txt</tspan></text><rect class="l2" x="674" y="175" width="181" height="23" fill="#15110F"/>
+  <text x="676" y="215" class="mono l3" fill="#A8A29E">distributed systems · AI engineering · DX</text>
+  <text x="676" y="238" class="mono"><tspan fill="#F97316">❯</tspan> <tspan fill="#F5EFE9">uptime</tspan></text><rect class="l4" x="674" y="221" width="105" height="23" fill="#15110F"/>
+  <text x="676" y="261" class="mono l5" fill="#A8A29E">13+ years · shipping since the SVN days</text>
+  <text x="676" y="284" class="mono"><tspan fill="#F97316">❯</tspan> <tspan fill="#F5EFE9">./ship --pair claude --to prod</tspan></text><rect class="l6" x="674" y="267" width="364" height="23" fill="#15110F"/>
+  <text x="676" y="307" class="mono l7" fill="#86EFAC">✓ designed  ✓ tested  ✓ deployed</text>
+  <g class="cur"><text x="676" y="330" class="mono" fill="#F97316">❯</text><rect class="blink" x="696" y="315" width="10" height="19" fill="#F97316"/></g>
+  </g>
+</g>
+</svg>
