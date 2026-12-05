@@ -99,11 +99,11 @@ I'm a **software architect and product engineer** with **13+ years** of building
 Short, practical posts about **backend and distributed systems**, **databases**, **AI engineering**, **observability** and the **fundamentals**: one idea, the trade-offs, and what I'd do about it. New posts go out Mondays and Wednesdays.
 
 <!-- BLOG-POST-LIST:START -->
-- [Check the Condition When the Reminder Fires, Not When It's Scheduled](https://stalin-pereira.com/check-the-condition-when-the-reminder-fires-not-when-its-scheduled/)
+- [Check the Condition When the Reminder Fires, Not When It&#39;s Scheduled](https://stalin-pereira.com/check-the-condition-when-the-reminder-fires-not-when-its-scheduled/)
 - [Building an MCP relay so Claude can read my health data](https://stalin-pereira.com/building-ai-health-mcp-relay/)
 - [The Model Handles Meaning, OpenCV Handles Geometry](https://stalin-pereira.com/the-model-handles-meaning-opencv-handles-geometry/)
-- [The Version Your Dependency Bot Can't See](https://stalin-pereira.com/the-version-your-dependency-bot-cant-see/)
-- [When the Audit Fails on a PR That Didn't Change Anything](https://stalin-pereira.com/when-the-audit-fails-on-a-pr-that-didnt-change-anything/)
+- [The Version Your Dependency Bot Can&#39;t See](https://stalin-pereira.com/the-version-your-dependency-bot-cant-see/)
+- [When the Audit Fails on a PR That Didn&#39;t Change Anything](https://stalin-pereira.com/when-the-audit-fails-on-a-pr-that-didnt-change-anything/)
 - [Making an LLM Agent Speak: One Process, Sentence Streaming, and Text for the Ear](https://stalin-pereira.com/making-an-llm-agent-speak-one-process-sentence-streaming-and-text-for-the-ear/)
 <!-- BLOG-POST-LIST:END -->
 
