@@ -99,12 +99,12 @@ I'm a **software architect and product engineer** with **13+ years** of building
 Short, practical posts about **backend and distributed systems**, **databases**, **AI engineering**, **observability** and the **fundamentals**: one idea, the trade-offs, and what I'd do about it. New posts go out Mondays and Wednesdays.
 
 <!-- BLOG-POST-LIST:START -->
+- [Testing Database Migrations When the Old Schemas Were Never Saved](https://stalin-pereira.com/testing-database-migrations-when-the-old-schemas-were-never-saved/)
 - [Several Services in One Process: Why service.name on a Span Doesn&#39;t Split Them in Your Traces](https://stalin-pereira.com/several-services-in-one-process-why-service-name-on-a-span-doesnt-split-them-in-your-traces/)
 - [A Cluster Dashboard Without Prometheus: What Polling Moleculer&#39;s $node Service Really Costs](https://stalin-pereira.com/a-cluster-dashboard-without-prometheus-what-polling-moleculers-node-service-really-costs/)
 - [The Test Double Is the Product: Building a Local SMS Emulator](https://stalin-pereira.com/the-test-double-is-the-product-building-a-local-sms-emulator/)
 - [Compiler, Not Parser: Building a Call Graph You Can Trust](https://stalin-pereira.com/compiler-not-parser-building-a-call-graph-you-can-trust/)
 - [Check the Condition When the Reminder Fires, Not When It&#39;s Scheduled](https://stalin-pereira.com/check-the-condition-when-the-reminder-fires-not-when-its-scheduled/)
-- [Building an MCP relay so Claude can read my health data](https://stalin-pereira.com/building-ai-health-mcp-relay/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://stalin-pereira.com/writing/"><b>Read everything →</b></a></p>
