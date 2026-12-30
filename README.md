@@ -99,12 +99,12 @@ I'm a **software architect and product engineer** with **13+ years** of building
 Short, practical posts about **backend and distributed systems**, **databases**, **AI engineering**, **observability** and the **fundamentals**: one idea, the trade-offs, and what I'd do about it. New posts go out Mondays and Wednesdays.
 
 <!-- BLOG-POST-LIST:START -->
+- [Measure Before You Script Your Window Manager](https://stalin-pereira.com/measure-before-you-script-your-window-manager/)
 - [Load-Testing a Streaming Bedrock Agent with JMeter: Sign It Yourself, Time the First Chunk](https://stalin-pereira.com/load-testing-a-streaming-bedrock-agent-with-jmeter-sign-it-yourself-time-the-first-chunk/)
 - [The Model Only Sees One Item: Enforce Cross-Item Rules in Code](https://stalin-pereira.com/the-model-only-sees-one-item-enforce-cross-item-rules-in-code/)
 - [Testing Database Migrations When the Old Schemas Were Never Saved](https://stalin-pereira.com/testing-database-migrations-when-the-old-schemas-were-never-saved/)
 - [Several Services in One Process: Why service.name on a Span Doesn&#39;t Split Them in Your Traces](https://stalin-pereira.com/several-services-in-one-process-why-service-name-on-a-span-doesnt-split-them-in-your-traces/)
 - [A Cluster Dashboard Without Prometheus: What Polling Moleculer&#39;s $node Service Really Costs](https://stalin-pereira.com/a-cluster-dashboard-without-prometheus-what-polling-moleculers-node-service-really-costs/)
-- [The Test Double Is the Product: Building a Local SMS Emulator](https://stalin-pereira.com/the-test-double-is-the-product-building-a-local-sms-emulator/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://stalin-pereira.com/writing/"><b>Read everything →</b></a></p>
